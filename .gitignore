@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Tokens
+.suno_token.json
+*.token
+
+# Downloads
+*.mp3
+*.mp4
+
+# OS
+.DS_Store
